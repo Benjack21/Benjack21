@@ -38,6 +38,3 @@ Y aprendiendo el uso de Docker.
 <span> 
   <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white">
 
-<p>Frontend</p>
-<span> 
-  <img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D">
