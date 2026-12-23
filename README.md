@@ -16,11 +16,11 @@
 <picture><img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="200" alt="Ilustración de programación"></picture>
 
 Soy Ingeniero en Informática titulado de Duoc UC, de Chile. Me gusta resolver problemas tecnológicos y aprender mediante proyectos prácticos.
-- 💻 Tengo experiencia en soporte a usuarios, mantenimiento de WordPress y resolución de incidencias.
-- 🖥️ He trabajado en laboratorios de virtualización y administración de sistemas Windows y Linux.
-- ⚙️ Desarrollo aplicaciones web con Python, Django, FastAPI, React y Docker.
-- 📊 Complemento mi formación con análisis y visualización de datos.
-- 🎧 Fuera de la tecnología, disfruto escuchar música, ver películas y series.
+- Tengo experiencia en soporte a usuarios, mantenimiento de WordPress y resolución de incidencias.
+- He trabajado en laboratorios de virtualización y administración de sistemas Windows y Linux.
+- Desarrollo aplicaciones web con Python, Django, FastAPI, React y Docker.
+- Complemento mi formación con análisis y visualización de datos.
+- Fuera de la tecnología, disfruto escuchar música, ver películas y series.
 <br clear="both">🛠️ Tecnologías y herramientas
 Soporte TI e infraestructura
 <p>
