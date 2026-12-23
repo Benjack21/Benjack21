@@ -21,7 +21,8 @@ Soy Ingeniero en Informática titulado de Duoc UC, de Chile. Me gusta resolver p
 - Desarrollo aplicaciones web con Python, Django, FastAPI, React y Docker.
 - Complemento mi formación con análisis y visualización de datos.
 - Fuera de la tecnología, disfruto escuchar música, ver películas y series.
-<br clear="both">🛠️ Tecnologías y herramientas
+<br clear="both">
+Tecnologías y herramientas
 Soporte TI e infraestructura
 <p>
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
